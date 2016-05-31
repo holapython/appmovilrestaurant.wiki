@@ -1,5 +1,5 @@
-Aplicación móvil y web para un restaurante: 
-El proyecto consiste en realizar un a aplicación para un restaurante, una persona va a un restaurante y se sienta en un numero determinado de la mesa y la aplicación te va mostrar la carta que tiene restaurante por categorías(menú, bebidas, etc). Esta aplicación va agilizar la atención y fidelizar al cliente. 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<Aplicación móvil y web para un restaurante>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+El proyecto consiste en realizar una aplicación para un restaurante, esta aplicación reducirá notablemente el tiempo de atención que se da en un restaurante, bueno supongamos que una persona va a un restaurante y se sienta en un numero determinado de la mesa y la aplicación te va mostrar la carta, en donde el cliente podrá realizar sus pedidos sin necesidad de llamarlo al personal que labora en el restaurante. Esta aplicación va agilizar la atención y fidelizar al cliente ya que ahora la tendencia es la utilizacion de telefonos inteligentes podriamos decir que tambien es un modelo de negocio para comercio electronico movil. 
 integrantes
 
 >Juan M. Pichihua Huaman
