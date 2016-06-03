@@ -3,6 +3,6 @@ El proyecto consiste en realizar una aplicación para un restaurante, esta aplic
 
 integrantes
 
->Juan M. Pichihua Huaman
->vituxo la evolution
->juan carlos merino
+>Juan M. Pichihua Huaman.
+>vituxo la evolution.
+>juan carlos merino.
