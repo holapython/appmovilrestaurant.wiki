@@ -4,5 +4,4 @@ El proyecto consiste en realizar una aplicación para un restaurante, esta aplic
 integrantes
 
 1.-Juan M. Pichihua Huaman.
-2.-Vituxo la evolution.
-3.-Juan Carlos merino.
+2.-Vituxo
