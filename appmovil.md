@@ -47,4 +47,4 @@ aquí se va detallar mas los casos de uso del jefe de reservas y del cliente
 ### 
 1.Juan M. Pichihua Huaman.
 ### 
-2.Vituxo
+2.Víctor alberto Lima toman 
