@@ -32,7 +32,7 @@ Para el proyecto se considero los siguientes requerimientos funcionales
 ### 
 A la aplicación van acceder dos usuarios:
 ###
-1. cliente: ****para poder utilizar esta aplicación el cliente tendrá que  descargar de la nube.****
+1. cliente: ****para poder utilizar esta aplicación el cliente tendrá que  descargar de la nube y tendra diferentes casos de uso.****
 2. jefe de reservas: ****es el personal encargado de modificar,gestionar reservar,actualizar la carta de menu, etc.****
  
 [caso del sistema ](https://mega.nz/#fm/5kZXUQAR)
