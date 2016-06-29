@@ -35,13 +35,13 @@ A la aplicación van acceder dos usuarios:
 1. cliente: ****para poder utilizar esta aplicación el cliente tendrá que  descargar de la nube.****
 2. jefe de reservas: ****es el personal encargado de modificar,gestionar reservar,actualizar la carta de menu, etc.****
  
-[caso del sistema ](https://mega.nz/#fm/J0QwTLAT)
+[caso del sistema ](https://mega.nz/#fm/5kZXUQAR)
 ####  
 **DIAGRAMAS DE CASOS DE USO**
 ### 
 aquí se va detallar mas los casos de uso del jefe de reservas y del cliente
 ### 
-[diagrama de casos de uso](https://mega.nz/#fm/J0QwTLAT)
+[diagrama de casos de uso jefe de reserva y del cliente](https://mega.nz/#fm/owJ3xJZa)
 ### 
 **INTEGRANTES**
 ### 
