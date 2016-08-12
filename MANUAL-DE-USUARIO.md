@@ -1,7 +1,7 @@
-**## MANUAL DE USUARIO**
+**MANUAL DE USUARIO**
 ### 1. descargar la aplicación y luego instalar 
 
-### 2. luego se debe hacer es ejecutar la aplicación después de haber instalado en el Android.
+### 2. luego se ejecutar la aplicación después de haber instalado en el Android.
 [se ejecuta la aplicacion](https://mega.nz/#fm/klgygJqa)
 ### 3. Luego nos va mostrar una ventana de logueo en donde se tiene identificar el cliente.
 [ventana de logueo](https://mega.nz/#fm/klgygJqa)
